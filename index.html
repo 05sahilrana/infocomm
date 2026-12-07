@@ -97,7 +97,7 @@
       box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
     .hm-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
     .hm-slide.active{opacity:1}
-    .hm-slider::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.35));pointer-events:none}
+    .hm-slider::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
     .hm-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:0;cursor:pointer;
       background:rgba(4,11,22,.55);color:#fff;font-size:1.9rem;line-height:1;display:flex;align-items:center;justify-content:center;padding-bottom:4px;
       opacity:.75;transition:opacity .2s,background .2s}
@@ -108,8 +108,15 @@
     .hm-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;cursor:pointer;background:rgba(255,255,255,.5);transition:background .2s,transform .2s}
     .hm-dots button.on{background:#fff;transform:scale(1.35)}
     .hm-slider::after{z-index:2}
-    .hm-gallery-btn{position:absolute;top:12px;right:12px;z-index:3;padding:.45rem .9rem;border-radius:999px;background:rgba(4,11,22,.6);color:#fff;font-size:.85rem;font-weight:700;text-decoration:none;backdrop-filter:blur(4px);transition:background .2s}
-    .hm-gallery-btn:hover{background:#e8590c}
+    .hm-group-link{position:absolute;inset:0;display:block}
+    .hm-group .hm-slide{transition:transform .6s ease}
+    .hm-group:hover .hm-slide{transform:scale(1.03)}
+    .hm-group-cap{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;
+      padding:1rem 1.1rem 1.2rem;color:#fff;pointer-events:none}
+    .hm-group-cap span{font-family:"Poppins",sans-serif;font-weight:600;font-size:1.05rem;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+    .hm-gallery-btn{pointer-events:auto;padding:.6rem 1.15rem;border-radius:999px;background:#e8590c;color:#fff !important;font-size:.92rem;font-weight:700;text-decoration:none;
+      box-shadow:0 6px 18px rgba(232,89,12,.45);transition:background .2s,transform .2s}
+    .hm-gallery-btn:hover{background:#ff6d1f;transform:translateY(-1px)}
     .hm-tricolor{position:absolute;left:0;right:0;bottom:0;display:flex;height:5px}
     .hm-tricolor span{flex:1}
     .hm-tricolor span:nth-child(1){background:var(--b-blue)}
@@ -336,25 +343,11 @@
           </div>
         </div>
 
-        <figure class="hm-slider" aria-label="Lab photos">
-          <img class="hm-slide active" src="https://cdn.jsdelivr.net/gh/SamannayaAdhikari/infocomm-lab-assets/hero8.jpeg" alt="Infocomm Lab photo" onerror="this.remove()">
-          <img class="hm-slide" src="Lab3.jpg" data-base="Lab3" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="Lab8.jpg" data-base="Lab8" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="Lab6.jpg" data-base="Lab6" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="Lab1.jpg" data-base="Lab1" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="https://cdn.jsdelivr.net/gh/SamannayaAdhikari/infocomm-lab-assets/hero3.jpeg" alt="Infocomm Lab photo" onerror="this.remove()">
-          <img class="hm-slide" src="Lab9.jpg" data-base="Lab9" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="Lab5.jpg" data-base="Lab5" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="Lab7.jpg" data-base="Lab7" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="https://cdn.jsdelivr.net/gh/SamannayaAdhikari/infocomm-lab-assets/hero9.jpeg" alt="Infocomm Lab photo" onerror="this.remove()">
-          <img class="hm-slide" src="Lab10.jpg" data-base="Lab10" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="Lab11.jpg" data-base="Lab11" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <img class="hm-slide" src="https://cdn.jsdelivr.net/gh/SamannayaAdhikari/infocomm-lab-assets/hero7.jpeg" alt="Infocomm Lab photo" onerror="this.remove()">
-          <img class="hm-slide" src="Lab12.jpg" data-base="Lab12" data-exts="jpeg,png,JPG,JPEG,PNG,webp,WEBP,jfif" alt="Infocomm Lab photo" onerror="hmNextImg(this)">
-          <button type="button" class="hm-nav hm-prev" aria-label="Previous photo">&#8249;</button>
-          <button type="button" class="hm-nav hm-next" aria-label="Next photo">&#8250;</button>
-          <div class="hm-dots" role="tablist" aria-label="Choose a photo"></div>
-          <a class="hm-gallery-btn" href="gallery.html">View gallery &rarr;</a>
+        <figure class="hm-slider hm-group" aria-label="InfoComm Lab group photo">
+          <a class="hm-group-link" href="gallery.html" aria-label="Open the photo gallery">
+            <img class="hm-slide active" src="Lab5.jpg" alt="InfoComm Lab members with faculty" onerror="this.onerror=null;this.src='Lab6.jpg'">
+          </a>
+          <figcaption class="hm-group-cap"><span>The InfoComm Lab family</span><a class="hm-gallery-btn" href="gallery.html">View gallery &rarr;</a></figcaption>
         </figure>
       </div>
       <div class="hm-tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -567,45 +560,6 @@
         es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
       }, { threshold: 0.08 });
       document.querySelectorAll('.hm-box, .hm-area, .hm-faculty a, .hm .publication-item, .hm-head, .hm-join').forEach(function (el) { el.classList.add('hm-reveal'); io.observe(el); });
-    })();
-  </script>
-  <script>
-    // home photo frame: auto cross-fade every 3 s through photos that loaded;
-    // arrows and dots let visitors jump to a photo (auto-play resumes 6 s after a click)
-    (function () {
-      var frame = document.querySelector('.hm-slider'); if (!frame) return;
-      var dotsBox = frame.querySelector('.hm-dots'), lastCount = -1;
-      function ok(img) { return img.complete && img.naturalWidth > 0; }
-      function list() { return Array.prototype.filter.call(frame.querySelectorAll('.hm-slide'), ok); }
-      function current(sl) { return sl.indexOf(frame.querySelector('.hm-slide.active')); }
-      function go(idx) {
-        var sl = list(); if (!sl.length) return;
-        idx = (idx + sl.length) % sl.length;
-        frame.querySelectorAll('.hm-slide.active').forEach(function (x) { x.classList.remove('active'); });
-        sl[idx].classList.add('active'); dots(sl, idx);
-      }
-      function dots(sl, idx) {
-        if (sl.length !== lastCount) {
-          lastCount = sl.length; dotsBox.innerHTML = '';
-          sl.forEach(function (_, i) {
-            var b = document.createElement('button'); b.type = 'button';
-            b.setAttribute('aria-label', 'Show photo ' + (i + 1));
-            b.addEventListener('click', function () { pause(); go(i); });
-            dotsBox.appendChild(b);
-          });
-        }
-        Array.prototype.forEach.call(dotsBox.children, function (b, i) {
-          b.classList.toggle('on', i === idx); b.setAttribute('aria-current', i === idx ? 'true' : 'false');
-        });
-      }
-      var timer = null;
-      function schedule(ms) { clearTimeout(timer); timer = setTimeout(function () { var sl = list(); if (sl.length > 1) go(current(sl) + 1); else fix(); schedule(3000); }, ms); }
-      function pause() { schedule(6000); }      // after a click: hold 6 s, then continue every 3 s
-      frame.querySelector('.hm-prev').addEventListener('click', function () { pause(); var sl = list(); go(current(sl) - 1); });
-      frame.querySelector('.hm-next').addEventListener('click', function () { pause(); var sl = list(); go(current(sl) + 1); });
-      function fix() { var sl = list(); var i = current(sl); if (i === -1) go(0); else dots(sl, i); }
-      [300, 1000, 2500, 5000].forEach(function (t) { setTimeout(fix, t); });
-      schedule(3000);
     })();
   </script>
   <script>
