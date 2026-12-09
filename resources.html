@@ -100,6 +100,12 @@
     .rs-uses ul{margin:0;padding:0;list-style:none}
     .rs-uses li{position:relative;padding:.45rem 0 .45rem 1.4rem;color:var(--text);font-size:.92rem;line-height:1.45}
     .rs-uses li::before{content:"";position:absolute;left:0;top:.85rem;width:8px;height:8px;border-radius:50%;background:var(--lab)}
+    .rs-people{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 0;padding:0}
+    .rs-people li{display:flex;align-items:center;gap:.55rem;padding:.5rem .9rem .5rem .6rem;border:1px solid var(--line);border-radius:12px;background:#fff}
+    .rs-people svg{flex:0 0 30px;width:30px;height:30px;padding:6px;border-radius:50%;box-sizing:border-box;background:color-mix(in srgb,var(--lab) 12%,#fff);
+      fill:none;stroke:var(--lab);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .rs-people span{display:block;font-size:.7rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+    .rs-people b{display:block;font-size:.95rem;color:var(--navy)}
     .rs-access{margin:1rem 0 0 !important;padding-top:.9rem;border-top:1px solid var(--line);font-size:.88rem;color:var(--text);line-height:1.5}
     .rs-access strong{color:var(--lab)}
     .rs-foot{text-align:center;color:var(--muted);margin:0}
@@ -175,6 +181,9 @@
             <span class="rs-lab-tag">Research workspace</span>
             <h2>InfoComm Lab</h2>
             <p>The shared home of our research group &mdash; a sitting and working area open to all students, where they carry out independent research, simulations and writing.</p>
+            <ul class="rs-people">
+              <li><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><div><span>Faculty in-charge</span><b>Dr. Siddhartha Sarma</b></div></li>
+            </ul>
           </header>
           <div class="rs-lab-body">
             <div>
@@ -193,6 +202,10 @@
             <span class="rs-lab-tag">Signal processing &amp; communication</span>
             <h2>SPComm Lab</h2>
             <p>A hands-on signal processing and communication lab for measuring, generating and analysing real radio signals &mdash; from bench measurements to SDR links.</p>
+            <ul class="rs-people">
+              <li><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><div><span>Faculty in-charge</span><b>Dr. Sourav Dutta</b></div></li>
+              <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><div><span>Lab assistant</span><b>Mohit Saini</b></div></li>
+            </ul>
           </header>
           <div class="rs-lab-body">
             <div>
@@ -211,6 +224,10 @@
             <span class="rs-lab-tag">5G &amp; beyond</span>
             <h2>Nexus Lab</h2>
             <p>Our 5G lab: an end-to-end 5G NR setup for research and live demonstrations, with connected drones and cameras for real-world use cases.</p>
+            <ul class="rs-people">
+              <li><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><div><span>Faculty in-charge</span><b>Dr. Adarsh Patel</b></div></li>
+              <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><div><span>Lab assistant</span><b>Anjali Guleria</b></div></li>
+            </ul>
           </header>
           <div class="rs-lab-body">
             <div>
@@ -272,5 +289,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-
-
