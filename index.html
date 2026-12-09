@@ -148,7 +148,7 @@
     .news-track a:hover{text-decoration:underline}
 
     /* stats */
-    .hm-stats{list-style:none;margin:-2.2rem 0 0;padding:0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);
+    .hm-stats{list-style:none;margin:-2.2rem 0 0;padding:0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);
       background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgba(11,45,81,.12);overflow:hidden}
     .hm-stats li{padding:1.4rem 1rem;text-align:center;border-right:1px solid var(--line)}
     .hm-stats li:last-child{border-right:0}
@@ -233,8 +233,9 @@
       .hm-wrap{padding:0 1rem}
       .hm-section{padding:3.2rem 0}
       .hm-hero{padding:1.5rem 0 3rem}
-      .hm-stats li{padding:1.1rem .5rem}
-      .hm-stats strong{font-size:1.6rem}
+      .hm-stats{grid-template-columns:repeat(2,1fr)}
+      .hm-stats li:nth-child(2){border-right:0}
+      .hm-stats li:nth-child(-n+2){border-bottom:1px solid var(--line)}
       .hm-areas{grid-template-columns:1fr}
       .hm-faculty{grid-template-columns:repeat(2,1fr)}
       .hm-join{padding:1.8rem 1.4rem}
@@ -325,7 +326,7 @@
             <li><time>Oct 7&ndash;10, 2026</time><p>The InfoComm Lab, with Dr. Adarsh Patel, showcased its 5G/6G research &mdash; posters and live demos &mdash; at <strong>India Mobile Congress 2026</strong>, Yashobhoomi, New Delhi (IIT Mandi booth, Hall 1). 📡</p></li>
             <li><time>Oct 2026</time><p>Our team at <strong>IMC 2026</strong>: N V Divya Lakshmi, Ishita Sharma, Sahil Rana, Anshuman Thakur, Abhay Upadhyay and Shivam Rajput presented work on cell-free massive MIMO testbeds, ISAC for 6G, AI-native O-RAN and RIS-assisted systems.</p></li>
             <li><time>Sep 2026</time><p><a href="https://www.researchgate.net/profile/Anuranjan-Jha" target="_blank" rel="noopener">Anuranjan Jha</a> and Shreya Srivastava presented the lab&rsquo;s work at <a href="https://pimrc2026.ieee-pimrc.org/" target="_blank" rel="noopener">IEEE PIMRC 2026</a>, Singapore. Congratulations!</p></li>
-            <li><time>2026</time><p>Welcome to our new members! <strong>Dibyajyoti Sarmah</strong> and <strong>Mohammad Umar</strong> joined as PhD scholars; Avantika, Shubham, Shruti, Ahmer and Yash joined as M.Tech (Research) scholars. N V Divya Lakshmi upgraded to PhD.</p></li>
+            <li><time>2026</time><p>Welcome to our new members! <strong>Dibyajyoti Sarmah</strong>, <strong>Mohammad Umar</strong> and <strong>Vansh</strong> joined as PhD scholars; Avantika, Shubham, Shruti, Ahmer and Yash joined as M.Tech (Research) scholars. N V Divya Lakshmi upgraded to PhD.</p></li>
             <li><time>2026</time><p><a href="https://www.linkedin.com/in/nv-divyalakshmi/" target="_blank" rel="noopener">N V Divya Lakshmi</a> received the <strong>IEEE Communications Society Student Travel Grant</strong> to attend IEEE VTC2026-Spring, Nice, France. 🏆</p></li>
             <li><time>2026</time><p><a href="https://www.linkedin.com/in/gopal-sai-krishna-6996a9124/" target="_blank" rel="noopener">Gopal Sai Krishna Chamarthi</a> received the <strong>ANRF International Travel Support (ITS)</strong> to attend IEEE VTC2026-Spring, Nice, France. 🏆</p></li>
             <li><time>Jul 17, 2026</time><p><a href="https://www.researchgate.net/profile/Anuranjan-Jha" target="_blank" rel="noopener">Anuranjan Jha</a> and <a href="https://www.linkedin.com/in/mohd-saif-ali-khan-193979147" target="_blank" rel="noopener">Mohd Saif Ali Khan</a> presented the lab&rsquo;s work at <a href="https://ece.iisc.ac.in/~spcom/2026/" target="_blank" rel="noopener">IEEE SPCOM 2026</a>, IISc Bengaluru. Congratulations to both!</p></li>
@@ -357,7 +358,8 @@
     <section class="hm-wrap">
       <ul class="hm-stats">
         <li><strong>6</strong><span>Faculty</span></li>
-        <li><strong>30</strong><span>Students &amp; researchers</span></li>
+        <li><strong>32</strong><span>Students &amp; researchers</span></li>
+        <li><strong>29</strong><span>Alumni</span></li>
         <li><strong>4</strong><span>Projects</span></li>
       </ul>
     </section>
